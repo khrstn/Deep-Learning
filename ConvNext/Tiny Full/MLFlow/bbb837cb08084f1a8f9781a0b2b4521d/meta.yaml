@@ -1,0 +1,14 @@
+artifact_uri: /content/drive/MyDrive/mlruns_butterfly/863161077463703778/bbb837cb08084f1a8f9781a0b2b4521d/artifacts
+end_time: 1764270895807
+entry_point_name: ''
+experiment_id: '863161077463703778'
+lifecycle_stage: active
+run_id: bbb837cb08084f1a8f9781a0b2b4521d
+run_name: Final_Evaluation_Metrics
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764270834238
+status: 3
+tags: []
+user_id: root

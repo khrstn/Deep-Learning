@@ -1,0 +1,14 @@
+artifact_uri: /content/drive/MyDrive/mlruns_butterfly/863161077463703778/e06386a95e264e4388d41e8603c2b77d/artifacts
+end_time: 1764270262030
+entry_point_name: ''
+experiment_id: '863161077463703778'
+lifecycle_stage: active
+run_id: e06386a95e264e4388d41e8603c2b77d
+run_name: Full_Model_AdamW_Cosine
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764266897800
+status: 4
+tags: []
+user_id: root
